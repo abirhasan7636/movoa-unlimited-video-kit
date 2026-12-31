@@ -1,0 +1,31 @@
+{
+  "name": "movoa-unlimited-video-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI, Agent Skill (SKILL.md), OpenAPI 3.1.0 client, and Streamable HTTP MCP verifier for Movoa unlimited AI video generation with sound.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "movoa-kit": "./bin/movoa-kit.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/live-contract.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "homepage": "https://movoa.ai/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abirhasan7636/movoa-unlimited-video-kit.git"
+  },
+  "keywords": [
+    "ai-video",
+    "agent-skills",
+    "mcp",
+    "streamable-http",
+    "openapi",
+    "minimax-h3",
+    "seedance",
+    "movoa"
+  ]
+}
